@@ -21,8 +21,33 @@ const gh = existsSync(ghPath)
   : { sample: true };
 
 const SAMPLE = gh.sample !== false;
-const FONT_PATH = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Regular.ttf";
-const FONT_BOLD_PATH = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Bold.ttf";
+
+// Font: ưu tiên bản trong repo (tự chứa, chạy được trên runner), rồi mới tới
+// font hệ thống. Runner Ubuntu không có JetBrains Mono, nên đường dẫn tuyệt đối
+// một mình làm workflow chết ở bước render.
+const FONT_CANDIDATES = {
+  regular: [
+    join(here, "fonts", "JetBrainsMono-Regular.ttf"),
+    "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Regular.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
+  ],
+  bold: [
+    join(here, "fonts", "JetBrainsMono-Bold.ttf"),
+    "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Bold.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",
+  ],
+};
+
+function pickFont(weight) {
+  const hit = FONT_CANDIDATES[weight].find((p) => existsSync(p));
+  if (!hit) {
+    throw new Error(
+      `Không tìm thấy font ${weight}. Đặt JetBrainsMono-${weight === "bold" ? "Bold" : "Regular"}.ttf ` +
+        `vào profile/fonts/ hoặc cài fonts-jetbrains-mono.`
+    );
+  }
+  return hit;
+}
 
 // ── tiện ích ────────────────────────────────────────────────────────────────
 const esc = (s) =>
@@ -70,8 +95,7 @@ function palette(mode) {
 const fontCache = new Map();
 async function fontB64(weight) {
   if (fontCache.has(weight)) return fontCache.get(weight);
-  const path = weight === "bold" ? FONT_BOLD_PATH : FONT_PATH;
-  if (!existsSync(path)) throw new Error(`Thiếu font: ${path}`);
+  const path = pickFont(weight);
   const text = [...charset].join("") + " ";
   const subset = await subsetFont(readFileSync(path), text, { targetFormat: "woff" });
   const b64 = subset.toString("base64");
