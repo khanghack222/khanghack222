@@ -42,7 +42,7 @@ function build(){
   for (const c of cards){
     if (!c.pair && !c.quad) flush();
     const img = new Image();
-    img.src = 'cards/' + c.base + '-' + theme() + '.svg';
+    img.src = 'profile/cards/' + c.base + '-' + theme() + '.svg';
     img.alt = c.base;
     if (c.href){ const a = document.createElement('a'); a.href = c.href; a.appendChild(img); img.style.marginBottom = '0'; img.style.display='block'; }
     if (c.full) { flush(); stage.appendChild(img); }
