@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="190" viewBox="0 0 630 190" role="img">
+<style>
+    @font-face{font-family:"JBM";font-weight:400;src:url(data:font/woff;base64,) format("woff")}
+    @font-face{font-family:"JBM";font-weight:700;src:url(data:font/woff;base64,) format("woff")}
+    text{font-family:"JBM",ui-monospace,monospace;fill:#FBF3EC}
+    .muted{fill:#A98F8B}
+    .accent{fill:#FF5A5E}
+    .sq{fill:#24100F}
+    .pop{opacity:0;animation:pop var(--dur,4200ms) ease-out infinite both;animation-delay:var(--d,0ms)}
+    @keyframes pop{0%{opacity:0;transform:scale(.55)}6%{opacity:1;transform:scale(1)}
+      88%{opacity:1;transform:scale(1)}94%{opacity:0;transform:scale(.55)}100%{opacity:0;transform:scale(.55)}}
+    @media(prefers-reduced-motion:reduce){
+      .pop{animation:none !important;opacity:1 !important;transform:none !important}
+      .fade{animation:none !important;opacity:1 !important}
+      .grow{animation:none !important;transform:none !important}
+    }</style>
+<rect x="0.5" y="0.5" width="629" height="189" rx="10" fill="#140A0B" stroke="#2E1A1C"/>
+<text x="40" y="52" font-size="20">nsfw-blocker-linux</text><text x="40" y="86" font-size="14" class="muted">Chặn nhiều lớp cho Linux và Windows: DNS cục bộ, tường lửa, chính sách trình duyệt, tự p…</text><circle cx="46" cy="118" r="5" fill="#FF5A5E"/><text x="60" y="123" font-size="14" class="muted">Shell</text><rect x="40" y="140" width="65" height="26" rx="13" fill="none" stroke="#2E1A1C"/><text x="72.5" y="158" font-size="12" text-anchor="middle" class="muted">linux</text><rect x="115" y="140" width="47.8" height="26" rx="13" fill="none" stroke="#2E1A1C"/><text x="138.9" y="158" font-size="12" text-anchor="middle" class="muted">dns</text><rect x="172.8" y="140" width="90.8" height="26" rx="13" fill="none" stroke="#2E1A1C"/><text x="218.20000000000002" y="158" font-size="12" text-anchor="middle" class="muted">firewall</text>
+</svg>

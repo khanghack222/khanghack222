@@ -1,0 +1,113 @@
+{
+  "username": "khanghack222",
+  "name": "KHANG",
+  "role": "Student vibecode, tự dựng và vận hành hạ tầng nhỏ",
+  "location": "Tuyên Quang, Việt Nam",
+  "email": "minhkhangadenz@gmail.com",
+  "about": [
+    {
+      "when": "đang làm",
+      "text": "Dựng trang hồ sơ này thành chồng thẻ SVG vẽ từ ô vuông đóng góp"
+    },
+    {
+      "when": "tuần này",
+      "text": "Đang học vibe code: đo trước khi sửa, log thật rồi mới mở file"
+    },
+    {
+      "when": "tháng trước",
+      "text": "Ship bộ chặn nhiều lớp cho Linux và Windows, tự phục hồi khi bị gỡ"
+    },
+    {
+      "when": "bắt đầu",
+      "text": "Mở tài khoản, đẩy kho thử nghiệm đầu tiên lên GitHub"
+    }
+  ],
+  "projects": [
+    {
+      "name": "hermanos-hub-nokey",
+      "url": "https://github.com/khanghack222/hermanos-hub-nokey",
+      "description": "Hub script cho môi trường thực thi Lua, gom module và tiện ích vào một chỗ.",
+      "language": "Lua",
+      "tags": [
+        "lua",
+        "hub",
+        "script"
+      ]
+    },
+    {
+      "name": "fast-nav-suite",
+      "url": "https://github.com/khanghack222/fast-nav-suite",
+      "description": "Bộ điều hướng nhanh cho trình duyệt: nhảy trang, mở nhanh, thao tác bàn phím.",
+      "language": "JavaScript",
+      "tags": [
+        "browser",
+        "navigation",
+        "keyboard"
+      ]
+    },
+    {
+      "name": "nsfw-blocker-linux",
+      "url": "https://github.com/khanghack222/nsfw-blocker-linux",
+      "description": "Chặn nhiều lớp cho Linux và Windows: DNS cục bộ, tường lửa, chính sách trình duyệt, tự phục hồi khi bị gỡ.",
+      "language": "Shell",
+      "tags": [
+        "linux",
+        "dns",
+        "firewall"
+      ]
+    },
+    {
+      "name": "oppo-vendor-init-root",
+      "url": "https://github.com/khanghack222/oppo-vendor-init-root",
+      "description": "Lấy quyền root trên OPPO/ColorOS mà không mở khoá bootloader, không vá boot.img.",
+      "language": "Shell",
+      "tags": [
+        "android",
+        "root",
+        "coloros"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/khanghack222"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "url": "mailto:minhkhangadenz@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A"
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B"
+    },
+    "squaresLight": [
+      "#F1E2DD",
+      "#F7C6BF",
+      "#F08A80",
+      "#E1141A",
+      "#9A0B10"
+    ],
+    "squaresDark": [
+      "#24100F",
+      "#5A0D12",
+      "#9A1218",
+      "#E1141A",
+      "#FF5A5E"
+    ],
+    "accentLight": "#E1141A",
+    "accentDark": "#FF5A5E"
+  }
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="96" viewBox="0 0 1280 96" role="img">
+<style>
+    @font-face{font-family:"JBM";font-weight:400;src:url(data:font/woff;base64,) format("woff")}
+    @font-face{font-family:"JBM";font-weight:700;src:url(data:font/woff;base64,) format("woff")}
+    text{font-family:"JBM",ui-monospace,monospace;fill:#1E0B0C}
+    .muted{fill:#7A5E5A}
+    .accent{fill:#E1141A}
+    .sq{fill:#F1E2DD}
+    .pop{opacity:0;animation:pop var(--dur,4200ms) ease-out infinite both;animation-delay:var(--d,0ms)}
+    @keyframes pop{0%{opacity:0;transform:scale(.55)}6%{opacity:1;transform:scale(1)}
+      88%{opacity:1;transform:scale(1)}94%{opacity:0;transform:scale(.55)}100%{opacity:0;transform:scale(.55)}}
+    @media(prefers-reduced-motion:reduce){
+      .pop{animation:none !important;opacity:1 !important;transform:none !important}
+      .fade{animation:none !important;opacity:1 !important}
+      .grow{animation:none !important;transform:none !important}
+    }</style>
+<rect x="0.5" y="0.5" width="1279" height="95" rx="10" fill="#FBF3EC" stroke="#EAD3CC"/>
+<text x="48" y="56" font-size="24">kho mã</text>
+     <text x="150" y="56" font-size="15" class="muted">tự viết, không tính bản sao</text>
+</svg>
