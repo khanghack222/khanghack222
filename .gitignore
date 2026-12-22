@@ -1,3 +1,6 @@
 node_modules/
 .DS_Store
 *.log
+
+# Trang xem trước cục bộ, không cần đẩy lên
+preview.html
