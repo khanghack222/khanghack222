@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "fetchedAt": "2026-12-22T12:59:17.623Z",
+  "fetchedAt": "2026-12-23T09:52:58.835Z",
   "login": "khanghack222",
   "followers": 2,
   "commits": 122,
@@ -9,10 +9,10 @@
   "mergedPrs": 7,
   "openIssues": 2,
   "stars": 0,
-  "repos": 10,
+  "repos": 11,
   "totalContributions": 168,
   "streak": {
-    "current": 1,
+    "current": 0,
     "longest": 4,
     "longestStart": "2026-06-18",
     "longestEnd": "2026-06-21"
@@ -1852,79 +1852,84 @@
       "date": "2026-12-22",
       "count": 1,
       "level": "FIRST_QUARTILE"
+    },
+    {
+      "date": "2026-12-23",
+      "count": 0,
+      "level": "NONE"
     }
   ],
   "languages": [
     {
       "name": "Lua",
-      "size": 12056567,
-      "percent": 89.54850395076312,
+      "size": 11097347,
+      "percent": 88.49710740654645,
       "color": "#000080"
     },
     {
       "name": "JavaScript",
-      "size": 628692,
-      "percent": 4.669523923834468,
+      "size": 663969,
+      "percent": 5.294899394208114,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
       "size": 538481,
-      "percent": 3.9994940480081,
+      "percent": 4.294180482360742,
       "color": "#3572A5"
     },
     {
       "name": "PowerShell",
       "size": 100382,
-      "percent": 0.745573588533577,
+      "percent": 0.800508142683467,
       "color": "#012456"
     },
     {
       "name": "Shell",
       "size": 78315,
-      "percent": 0.5816739613277987,
+      "percent": 0.624532238790378,
       "color": "#89e051"
     },
     {
       "name": "CSS",
       "size": 24490,
-      "percent": 0.18189612862054255,
+      "percent": 0.19529840423898817,
       "color": "#663399"
     },
     {
       "name": "HTML",
       "size": 20649,
-      "percent": 0.1533676259651116,
+      "percent": 0.1646678950237185,
       "color": "#e34c26"
     },
     {
       "name": "Batchfile",
       "size": 8115,
-      "percent": 0.060273053644577496,
+      "percent": 0.06471402819107346,
       "color": "#C1F12E"
     },
     {
       "name": "C#",
       "size": 3878,
-      "percent": 0.02880331509965145,
+      "percent": 0.03092557009550004,
       "color": "#7355dd"
     },
     {
       "name": "Dockerfile",
       "size": 2540,
-      "percent": 0.01886550292756954,
+      "percent": 0.020255530696897915,
       "color": "#384d54"
     },
     {
       "name": "C",
       "size": 1600,
-      "percent": 0.011883781371697348,
+      "percent": 0.012759389415368765,
       "color": "#555555"
     },
     {
       "name": "Procfile",
       "size": 19,
-      "percent": 0.000141119903788906,
+      "percent": 0.00015151774930750406,
       "color": "#3B2F63"
     }
   ],
@@ -1934,9 +1939,18 @@
       "url": "https://github.com/khanghack222/hermanos-hub-nokey",
       "description": "",
       "language": "Lua",
-      "sizeKb": 11963,
-      "pushed": "2026-12-22T00:36:31Z",
-      "headline": "cdn: cap nhat 2026-12-22T00:36Z"
+      "sizeKb": 17589,
+      "pushed": "2026-12-23T06:00:10Z",
+      "headline": "cdn: cap nhat 2026-12-23T06:00Z"
+    },
+    {
+      "name": "khanghack222",
+      "url": "https://github.com/khanghack222/khanghack222",
+      "description": "GitHub profile README dựng từ SVG động",
+      "language": "JavaScript",
+      "sizeKb": 381,
+      "pushed": "2026-12-22T13:13:18Z",
+      "headline": "chore: cập nhật dấu thời gian README"
     },
     {
       "name": "opencode-unlimited-rig",
@@ -1991,15 +2005,6 @@
       "sizeKb": 17,
       "pushed": "2026-11-15T10:22:01Z",
       "headline": "fix: add exact PlaceId and UniverseId mapping for Clean Everything an…"
-    },
-    {
-      "name": "zitnits-link4m-headless",
-      "url": "https://github.com/khanghack222/zitnits-link4m-headless",
-      "description": "Pure API Headless Link4M Bypass Suite & Loader",
-      "language": "JavaScript",
-      "sizeKb": 51,
-      "pushed": "2026-11-08T10:11:07Z",
-      "headline": "feat: integrate Tesseract WASM OCR for zero-interaction advertiser we…"
     }
   ]
 }
