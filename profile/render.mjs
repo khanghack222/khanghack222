@@ -199,7 +199,8 @@ async function cardHeader(mode) {
     for (let y = 0; y < 7; y++) {
       for (let x = 0; x < 5; x++) {
         if (g[y][x] !== "1") continue;
-        const px = startX + (col * 6 + x) * NSTEP;
+        // col đã nhảy 6 cột mỗi chữ (5 ô chữ + 1 ô cách), không nhân 6 lần nữa
+        const px = startX + (col + x) * NSTEP;
         const py = nameY + y * NSTEP;
         const d = 900 + order * 26;
         order++;

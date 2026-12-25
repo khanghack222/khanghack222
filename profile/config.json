@@ -82,32 +82,32 @@
   ],
   "colors": {
     "light": {
-      "card": "#FBF3EC",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "muted": "#7A5E5A"
+      "card": "#f1f3f5",
+      "border": "#d3dae0",
+      "text": "#0d0f11",
+      "muted": "#56636d"
     },
     "dark": {
-      "card": "#140A0B",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "muted": "#A98F8B"
+      "card": "#15181b",
+      "border": "#282f35",
+      "text": "#e2e9ee",
+      "muted": "#7d8992"
     },
     "squaresLight": [
-      "#F1E2DD",
-      "#F7C6BF",
-      "#F08A80",
-      "#E1141A",
-      "#9A0B10"
+      "#e3e8ec",
+      "#bfe3cd",
+      "#86d0a4",
+      "#3fae72",
+      "#0f7a40"
     ],
     "squaresDark": [
-      "#24100F",
-      "#5A0D12",
-      "#9A1218",
-      "#E1141A",
-      "#FF5A5E"
+      "#1b1f23",
+      "#1e4232",
+      "#226a47",
+      "#309a61",
+      "#54e08a"
     ],
-    "accentLight": "#E1141A",
-    "accentDark": "#FF5A5E"
+    "accentLight": "#0f7a40",
+    "accentDark": "#54e08a"
   }
 }
