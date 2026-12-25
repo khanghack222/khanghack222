@@ -1,18 +1,18 @@
 {
   "sample": false,
-  "fetchedAt": "2026-12-24T10:15:44.632Z",
+  "fetchedAt": "2026-12-25T07:15:15.067Z",
   "login": "khanghack222",
   "followers": 2,
-  "commits": 122,
+  "commits": 124,
   "prs": 26,
   "issues": 2,
-  "mergedPrs": 7,
+  "mergedPrs": 9,
   "openIssues": 2,
   "stars": 0,
   "repos": 11,
-  "totalContributions": 168,
+  "totalContributions": 170,
   "streak": {
-    "current": 0,
+    "current": 1,
     "longest": 4,
     "longestStart": "2026-06-18",
     "longestEnd": "2026-06-21"
@@ -1862,6 +1862,11 @@
       "date": "2026-12-24",
       "count": 0,
       "level": "NONE"
+    },
+    {
+      "date": "2026-12-25",
+      "count": 2,
+      "level": "FIRST_QUARTILE"
     }
   ],
   "languages": [
@@ -1944,9 +1949,9 @@
       "url": "https://github.com/khanghack222/khanghack222",
       "description": "GitHub profile README dựng từ SVG động",
       "language": "JavaScript",
-      "sizeKb": 395,
-      "pushed": "2026-12-23T09:52:59Z",
-      "headline": "chore: làm mới thẻ hồ sơ"
+      "sizeKb": 437,
+      "pushed": "2026-12-25T07:14:46Z",
+      "headline": "style: đổi thẻ sang palette nhôm, sửa toạ độ chữ KHANG"
     },
     {
       "name": "hermanos-hub-nokey",

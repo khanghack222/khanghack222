@@ -2,10 +2,10 @@
 <style>
     @font-face{font-family:"JBM";font-weight:400;src:url(data:font/woff;base64,) format("woff")}
     @font-face{font-family:"JBM";font-weight:700;src:url(data:font/woff;base64,) format("woff")}
-    text{font-family:"JBM",ui-monospace,monospace;fill:#1E0B0C}
-    .muted{fill:#7A5E5A}
-    .accent{fill:#E1141A}
-    .sq{fill:#F1E2DD}
+    text{font-family:"JBM",ui-monospace,monospace;fill:#0d0f11}
+    .muted{fill:#56636d}
+    .accent{fill:#0f7a40}
+    .sq{fill:#e3e8ec}
     .pop{opacity:0;animation:pop var(--dur,4200ms) ease-out infinite both;animation-delay:var(--d,0ms)}
     @keyframes pop{0%{opacity:0;transform:scale(.55)}6%{opacity:1;transform:scale(1)}
       88%{opacity:1;transform:scale(1)}94%{opacity:0;transform:scale(.55)}100%{opacity:0;transform:scale(.55)}}
@@ -14,6 +14,6 @@
       .fade{animation:none !important;opacity:1 !important}
       .grow{animation:none !important;transform:none !important}
     }</style>
-<rect x="0.5" y="0.5" width="629" height="189" rx="10" fill="#FBF3EC" stroke="#EAD3CC"/>
-<text x="40" y="52" font-size="20">hermanos-hub-nokey</text><text x="40" y="86" font-size="14" class="muted">Hub script cho môi trường thực thi Lua, gom module và tiện ích vào một chỗ.</text><circle cx="46" cy="118" r="5" fill="#E1141A"/><text x="60" y="123" font-size="14" class="muted">Lua</text><rect x="40" y="140" width="47.8" height="26" rx="13" fill="none" stroke="#EAD3CC"/><text x="63.9" y="158" font-size="12" text-anchor="middle" class="muted">lua</text><rect x="97.8" y="140" width="47.8" height="26" rx="13" fill="none" stroke="#EAD3CC"/><text x="121.69999999999999" y="158" font-size="12" text-anchor="middle" class="muted">hub</text><rect x="155.6" y="140" width="73.6" height="26" rx="13" fill="none" stroke="#EAD3CC"/><text x="192.39999999999998" y="158" font-size="12" text-anchor="middle" class="muted">script</text>
+<rect x="0.5" y="0.5" width="629" height="189" rx="10" fill="#f1f3f5" stroke="#d3dae0"/>
+<text x="40" y="52" font-size="20">hermanos-hub-nokey</text><text x="40" y="86" font-size="14" class="muted">Hub script cho môi trường thực thi Lua, gom module và tiện ích vào một chỗ.</text><circle cx="46" cy="118" r="5" fill="#0f7a40"/><text x="60" y="123" font-size="14" class="muted">Lua</text><rect x="40" y="140" width="47.8" height="26" rx="13" fill="none" stroke="#d3dae0"/><text x="63.9" y="158" font-size="12" text-anchor="middle" class="muted">lua</text><rect x="97.8" y="140" width="47.8" height="26" rx="13" fill="none" stroke="#d3dae0"/><text x="121.69999999999999" y="158" font-size="12" text-anchor="middle" class="muted">hub</text><rect x="155.6" y="140" width="73.6" height="26" rx="13" fill="none" stroke="#d3dae0"/><text x="192.39999999999998" y="158" font-size="12" text-anchor="middle" class="muted">script</text>
 </svg>
