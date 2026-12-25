@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "fetchedAt": "2026-12-25T07:15:15.067Z",
+  "fetchedAt": "2026-12-25T10:23:03.373Z",
   "login": "khanghack222",
   "followers": 2,
   "commits": 124,
@@ -1873,73 +1873,73 @@
     {
       "name": "Lua",
       "size": 11097347,
-      "percent": 88.49710740654645,
+      "percent": 88.4964228531018,
       "color": "#000080"
     },
     {
       "name": "JavaScript",
-      "size": 663969,
-      "percent": 5.294899394208114,
+      "size": 664066,
+      "percent": 5.295631968466688,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
       "size": 538481,
-      "percent": 4.294180482360742,
+      "percent": 4.294147265500584,
       "color": "#3572A5"
     },
     {
       "name": "PowerShell",
       "size": 100382,
-      "percent": 0.800508142683467,
+      "percent": 0.8005019504968229,
       "color": "#012456"
     },
     {
       "name": "Shell",
       "size": 78315,
-      "percent": 0.624532238790378,
+      "percent": 0.6245274078336622,
       "color": "#89e051"
     },
     {
       "name": "CSS",
       "size": 24490,
-      "percent": 0.19529840423898817,
+      "percent": 0.19529689354333638,
       "color": "#663399"
     },
     {
       "name": "HTML",
       "size": 20649,
-      "percent": 0.1646678950237185,
+      "percent": 0.16466662126485718,
       "color": "#e34c26"
     },
     {
       "name": "Batchfile",
       "size": 8115,
-      "percent": 0.06471402819107346,
+      "percent": 0.06471352760735707,
       "color": "#C1F12E"
     },
     {
       "name": "C#",
       "size": 3878,
-      "percent": 0.03092557009550004,
+      "percent": 0.030925330876319254,
       "color": "#7355dd"
     },
     {
       "name": "Dockerfile",
       "size": 2540,
-      "percent": 0.020255530696897915,
+      "percent": 0.020255374013886256,
       "color": "#384d54"
     },
     {
       "name": "C",
       "size": 1600,
-      "percent": 0.012759389415368765,
+      "percent": 0.012759290717408667,
       "color": "#555555"
     },
     {
       "name": "Procfile",
       "size": 19,
-      "percent": 0.00015151774930750406,
+      "percent": 0.0001515165772692279,
       "color": "#3B2F63"
     }
   ],
@@ -1949,9 +1949,9 @@
       "url": "https://github.com/khanghack222/khanghack222",
       "description": "GitHub profile README dựng từ SVG động",
       "language": "JavaScript",
-      "sizeKb": 437,
-      "pushed": "2026-12-25T07:14:46Z",
-      "headline": "style: đổi thẻ sang palette nhôm, sửa toạ độ chữ KHANG"
+      "sizeKb": 478,
+      "pushed": "2026-12-25T07:15:15Z",
+      "headline": "chore: làm mới thẻ hồ sơ"
     },
     {
       "name": "hermanos-hub-nokey",
