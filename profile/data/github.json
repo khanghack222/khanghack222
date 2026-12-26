@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "fetchedAt": "2026-12-25T10:23:03.373Z",
+  "fetchedAt": "2026-12-26T09:50:23.748Z",
   "login": "khanghack222",
   "followers": 2,
   "commits": 124,
@@ -12,7 +12,7 @@
   "repos": 11,
   "totalContributions": 170,
   "streak": {
-    "current": 1,
+    "current": 0,
     "longest": 4,
     "longestStart": "2026-06-18",
     "longestEnd": "2026-06-21"
@@ -1867,6 +1867,11 @@
       "date": "2026-12-25",
       "count": 2,
       "level": "FIRST_QUARTILE"
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0,
+      "level": "NONE"
     }
   ],
   "languages": [
@@ -1949,8 +1954,8 @@
       "url": "https://github.com/khanghack222/khanghack222",
       "description": "GitHub profile README dựng từ SVG động",
       "language": "JavaScript",
-      "sizeKb": 478,
-      "pushed": "2026-12-25T07:15:15Z",
+      "sizeKb": 535,
+      "pushed": "2026-12-25T10:23:04Z",
       "headline": "chore: làm mới thẻ hồ sơ"
     },
     {
